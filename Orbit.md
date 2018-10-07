@@ -4,4 +4,4 @@ Orbit es un rodeo y un conjunto de soluciones a problemas relacionados con la in
 
 ## PiranhaLab
 
-PiranhaLab es un laboratorio que busca impulsar el desarrollo de software en México y latinoamérica y que hace especial enfásis en las prácticas artísticas audiovisuales.
+PiranhaLab es un laboratorio que busca impulsar el desarrollo de software en México y latinoamérica y que hace especial énfasis en las prácticas artísticas audiovisuales.
